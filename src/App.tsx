@@ -1,6 +1,3 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 import BoatelLogo from './assets/Estuary Dreamz BOATEL.jpeg'
 // import BoatelLogo from './assets/Estuary Dreamz BOATEL.jpeg'
@@ -9,7 +6,6 @@ import DestinyLogo from './assets/Destiny DreamZ Villa.jpeg'
 import star13Logo from './assets/star13-groups Logo.png'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
    <div className="site" style={{ width: '100%'}}>
