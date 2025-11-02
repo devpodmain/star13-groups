@@ -69,7 +69,8 @@ function App() {
             </div>
             <h3 className="card-title">Destiny DreamZ <br /> Villa</h3>
             <p className="card-desc">A place where you can be at peace</p>
-            <button className="btn btn-c">Visit</button>
+
+            <a className="btn btn-c" href="https://destiny-dream-z-villa.vercel.app/" target="_blank" rel="noopener noreferrer">Visit</a>
           </article>
 
           <article className="card">
