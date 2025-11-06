@@ -73,14 +73,14 @@ function App() {
             <a className="btn btn-c" href="https://destiny-dream-z-villa.vercel.app/" target="_blank" rel="noopener noreferrer">Visit</a>
           </article>
 
-          <article className="card">
+          {/* <article className="card">
             <div className="icon icon-d" aria-hidden>
               <img src={BoatelLogo} style={{ height: '100%', width: '100%', borderRadius: '8px' }} />
             </div>
             <h3 className="card-title">Business D</h3>
             <p className="card-desc">Brief description of Business D</p>
             <button className="btn btn-d">Visit</button>
-          </article>
+          </article> */}
         </section>
       </main>
 
