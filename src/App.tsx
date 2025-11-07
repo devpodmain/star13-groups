@@ -56,7 +56,7 @@ function App() {
 
           <article className="card">
             <div className="icon icon-b" aria-hidden>
-              <img src={DarshanLogo} style={{ height: '140px', width: '140px', borderRadius: '8px' }} />
+              <img src={DarshanLogo} style={{ height: '190px', width: '190px', borderRadius: '8px' }} />
             </div>
             <h3 className="card-title">Darshan Medical Centre</h3>
             <p className="card-desc">One of the Best medical centre in city</p>
